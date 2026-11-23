@@ -15,6 +15,8 @@ import sys
 import matplotlib.pyplot as plt
 from deap.benchmarks.tools import hypervolume
 
+import utils.transport
+import utils.session
 """ This function takes a data file and a number (which represents a percentage)
 and returns this percentage of the data file as a random sample"""
 def read_knapsack_data(f,percent):
